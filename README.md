@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # VARUN KULKARNI
@@ -81,20 +82,24 @@ A Go-based gateway that provides observability and operational controls for AI a
 <tr>
 <td width="50%" valign="top">
 
-### [goqueue](https://github.com/Varun0856/goqueue)
+### [Nocturn](https://github.com/Varun0856/nocturn)
 
-**Concurrent Background Job Processing**
+**Local-First AI Copilot for DevOps & SRE**
 
-A background job processing system implemented in Go, using worker pools and channel-based execution.
+A Linux-native AI copilot that monitors system health, investigates operational issues, and suggests fixes using a locally running language model. Every action requires explicit approval.
 
-- Fixed-size worker pool
-- Concurrent job execution
-- Job lifecycle tracking
-- Snapshot-based persistence
-- Interrupted-job recovery
-- Graceful shutdown
+- Live Linux system monitoring and diagnostics
+- CPU, memory, disk, process, network and service inspection
+- Local LLM-powered explanations through Ollama
+- Approval-gated command execution with read, write and destructive command classification
+- Hash-chained, tamper-evident audit logging
+- Historical metrics, trend detection and incident tracking
+- Interactive terminal dashboard built with Bubble Tea
+- Demo environment for safely testing failure scenarios
 
-`Go` `Concurrency` `Docker`
+`Go` `Linux` `Ollama` `Bubble Tea` `systemd`
+
+<sub>Alpha · Local-first · Human-approved execution</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -187,6 +192,7 @@ Contributing to an established codebase has involved investigating issues, under
 ### `connect`
 
 [![GitHub](https://img.shields.io/badge/GitHub-Varun0856-181717?style=flat-square&logo=github)](https://github.com/Varun0856)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varun-kulkarni80/)
 [![Sponsors](https://img.shields.io/badge/Sponsors-Open_Source_Support-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Varun0856)
 
 <br/>
