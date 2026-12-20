@@ -9,7 +9,8 @@ Computer Science Student · PES University · Bengaluru, India
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Varun0856)
-[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-4_Merged_PRs-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://github.com/search?q=org%3Aopen-telemetry+author%3AVarun0856+is%3Amerged&type=pullrequests)
+![Backend Engineering](https://img.shields.io/badge/Backend_Engineering-2563EB?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Open_Source-425CC7?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
