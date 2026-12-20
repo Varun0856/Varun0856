@@ -1,101 +1,195 @@
-<h1 align="center">Varun Kulkarni</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Go Developer · Backend Engineering · Systems & Cloud-Native Infrastructure</strong>
-  <br>
-  Computer Science Student at PES University, Bengaluru
-</p>
+# VARUN KULKARNI
 
-<p align="center">
-  <a href="https://github.com/sponsors/Varun0856">
-    <img src="https://img.shields.io/badge/Sponsor_My_Work-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor me on GitHub">
-  </a>
-  <a href="https://github.com/Varun0856">
-    <img src="https://img.shields.io/badge/GitHub-Varun0856-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://github.com/search?q=org%3Aopen-telemetry+author%3AVarun0856+is%3Amerged&type=pullrequests">
-    <img src="https://img.shields.io/badge/OpenTelemetry-4_Merged_Contributions-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry contributions">
-  </a>
-</p>
+### `SOFTWARE DEVELOPMENT` · `BACKEND ENGINEERING` · `SYSTEMS`
+
+Computer Science Student · PES University · Bengaluru, India
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Varun0856)
+[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-4_Merged_PRs-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)](https://github.com/search?q=org%3Aopen-telemetry+author%3AVarun0856+is%3Amerged&type=pullrequests)
+
+</div>
 
 ---
 
-## About
+## `$ whoami`
 
-I'm interested in building reliable software and understanding the systems behind it.
+I'm a computer science student focused on backend engineering and building reliable software systems.
 
-My primary focus is **Go, backend engineering, and Linux**. I enjoy exploring concurrency, networking, APIs, system behavior, and the engineering decisions that make software reliable and maintainable.
+I began my development journey with **JavaScript**, building full-stack applications and backend services using Node.js, Express, React, and PostgreSQL. This experience gave me a strong foundation in application development, API design, databases, and real-time systems.
 
-I'm an active contributor to the **OpenTelemetry Go ecosystem**, with four merged contributions. I value understanding established codebases, writing meaningful tests, and collaborating with maintainers to deliver focused improvements.
+Over time, my interests expanded toward concurrency, systems programming, and infrastructure, leading me to **Go**, which is now my primary language of focus.
 
-My long-term interests lie in systems engineering, distributed systems, and cloud-native infrastructure, particularly Site Reliability Engineering and Platform Engineering.
+I continue to work across both ecosystems: JavaScript for full-stack and application development, and Go for backend services and systems-oriented software.
 
-## Open Source
+My broader interests include distributed systems, observability, Linux, networking, and cloud-native infrastructure.
 
-**OpenTelemetry**
+---
 
-- 4 merged contributions.
-- Experience navigating and contributing to an established Go codebase.
-- Familiar with issue ownership, pull request workflows, code reviews, and maintainer collaboration.
-- Working toward more substantial implementation, testing, and performance-related contributions.
+## `$ ls ./projects`
 
-[Explore my merged OpenTelemetry contributions](https://github.com/search?q=org%3Aopen-telemetry+author%3AVarun0856+is%3Amerged&type=pullrequests)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Technologies & Tools
+### Code Clash Arena
 
-**Languages**
+**Real-Time Competitive Programming Platform**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+A real-time competitive programming platform featuring multiplayer Battle Royale matches, 1v1 duels, skill-based matchmaking, and AI-driven practice opponents.
 
-**Backend & Databases**
+- Multiplayer elimination matches supporting 20–50 players
+- Elo-style matchmaking and synchronized 1v1 duels
+- Real-time match state and leaderboard updates using Socket.IO
+- Multi-language code execution through Judge0
+- Shadow AI opponents using pre-generated solutions and statistical simulation
+- Daily challenges, streaks, and in-game coin economy
+- Topic-level skill tracking and visual skill graphs
+- Post-match performance analysis and targeted practice recommendations
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+`JavaScript` `Node.js` `Express` `React`
+`PostgreSQL` `Prisma` `Socket.IO` `Judge0`
 
-**Systems & Infrastructure**
+<sub>Private repository · Public launch in progress</sub>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-## Currently Exploring
+### [Bellwether](https://github.com/Varun0856/bellwether)
+
+**AI Agent Observability & Incident Response**
+
+A Go-based gateway that provides observability and operational controls for AI agents interacting with LLM providers.
+
+- Usage tracking and budget enforcement
+- Runaway-loop detection and automatic cooldowns
+- Concurrency controls
+- Incident detection and notifications
+- PostgreSQL-backed usage and incident history
+- Prometheus metrics
+- Streaming API responses
+
+`Go` `PostgreSQL` `Prometheus`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### [goqueue](https://github.com/Varun0856/goqueue)
+
+**Concurrent Background Job Processing**
+
+A background job processing system implemented in Go, using worker pools and channel-based execution.
+
+- Fixed-size worker pool
+- Concurrent job execution
+- Job lifecycle tracking
+- Snapshot-based persistence
+- Interrupted-job recovery
+- Graceful shutdown
+
+`Go` `Concurrency` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### [VoxIntel](https://github.com/Varun0856/VoxIntel)
+
+**AI-Powered Panel Intelligence**
+
+A platform for recording, transcribing, and analysing panel discussions using speech recognition and language models.
+
+- Audio recording and transcription
+- LLM-powered discussion analysis
+- Automated summaries and key takeaways
+- Session management
+- Markdown export of transcripts and summaries
+
+`Go` `AI` `Whisper`
+
+</td>
+</tr>
+</table>
+
+---
+
+## `$ git log --open-source`
+
+### OpenTelemetry Go
+
+Open-source contributor to the OpenTelemetry Go ecosystem.
+
+**4 merged pull requests**
+
+Contributing to an established codebase has involved investigating issues, understanding existing implementations, navigating project conventions, and collaborating through the review process.
+
+[![View Contributions](https://img.shields.io/badge/View_Merged_Contributions-425CC7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/search?q=org%3Aopen-telemetry+author%3AVarun0856+is%3Amerged&type=pullrequests)
+
+---
+
+## `$ tech --list`
+
+<div align="center">
+
+### Languages
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### Backend & Frontend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### Systems & Infrastructure
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### Development Environment
+
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
+
+</div>
+
+---
+
+## `$ currently_exploring`
 
 - Advanced Go, concurrency, memory management, and performance.
-- Prometheus, OpenTelemetry, and observability engineering.
-- Kubernetes and cloud-native infrastructure.
+- Observability and instrumentation with Prometheus and OpenTelemetry.
+- Linux internals, networking, and operating system fundamentals.
 - Distributed systems, replication, and fault tolerance.
-- System design and reliability engineering.
-- Contributing to established Go and CNCF projects.
-
-## Support My Open Source Work
-
-I believe open source grows through people who build, maintain, review, and improve software together.
-
-If you find my contributions useful or want to support my journey in Go and cloud-native open source, consider sponsoring me.
-
-<p align="center">
-  <a href="https://github.com/sponsors/Varun0856">
-    <img src="https://img.shields.io/badge/Become_a_Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Become a sponsor">
-  </a>
-</p>
-
-Every contribution helps me dedicate more time to learning, building, and contributing to open-source software.
-
-## Find Me
-
-- GitHub: [@Varun0856](https://github.com/Varun0856)
-- GitHub Sponsors: [github.com/sponsors/Varun0856](https://github.com/sponsors/Varun0856)
+- Kubernetes and cloud-native infrastructure.
+- Contributing to Go and CNCF projects.
 
 ---
 
-<p align="center">
-  <i>Understanding systems. Building reliable software. Contributing to open source.</i>
-</p>
+<div align="center">
+
+### `connect`
+
+[![GitHub](https://img.shields.io/badge/GitHub-Varun0856-181717?style=flat-square&logo=github)](https://github.com/Varun0856)
+[![Sponsors](https://img.shields.io/badge/Sponsors-Open_Source_Support-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Varun0856)
+
+<br/>
+
+*Build things. Understand how they work. Make them better.*
+
+</div>
